@@ -1,0 +1,51 @@
+name: geo_link
+description: A real-time location tracking app built with Flutter and Riverpod.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  
+  # Routing
+  go_router: ^14.2.0
+  
+  # Networking
+  dio: ^5.4.0
+  
+  # Data Classes
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  
+  # Location
+  geolocator: ^11.0.0
+  google_maps_flutter: ^2.5.3
+  
+  # Utils
+  intl: ^0.19.0
+  logger: ^2.0.2+1
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  
+  # Code Generation
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.4.0
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+  
+  # Property-Based Testing
+  glados: ^1.1.1
+
+flutter:
+  uses-material-design: true
